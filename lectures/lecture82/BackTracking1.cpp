@@ -80,7 +80,7 @@ void Print(vector<string> Ans, int n)
 {
     for (int i = 0; i < n; i++)
     {
-        cout << Ans[i] <<" "<< endl;
+        cout << Ans[i]<< endl;
     }
 }
 
