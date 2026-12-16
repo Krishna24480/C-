@@ -4,7 +4,7 @@
 using namespace std;
 
 // Node class
-class Node
+class Node 
 {
 public:
     int data;
