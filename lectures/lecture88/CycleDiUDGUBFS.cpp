@@ -84,8 +84,7 @@ int main()
 
     // 5 4 0 1 0 2 1 3 1 4 //Ans:NO
 
-    int n,
-        m;
+    int n,m;
 
     cout << "Enter number of vertices: ";
     cin >> n;
