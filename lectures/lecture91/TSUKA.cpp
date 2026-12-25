@@ -12,7 +12,7 @@ vector<int> topologicalSort(vector<vector<int>> &edges, int v, int e)
     // Step 1: Create Adjacency List
     unordered_map<int, list<int>> adj;
 
-    for (int i = 0; i < edges.size(); i++)
+    for (int i = 0; i < e; i++)
     {
         int u = edges[i][0];
         int v = edges[i][1];
