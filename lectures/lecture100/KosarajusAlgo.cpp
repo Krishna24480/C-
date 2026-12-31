@@ -1,4 +1,4 @@
-// Strongly Connected Compunents in Directed Graphs using Kosaraju's Alogrithm
+// Strongly Connected Components in Directed Graphs using Kosaraju's Algorithm
 
 #include <iostream>
 #include <vector>
@@ -37,7 +37,7 @@ void revDfs(int node, unordered_map<int, bool> &vis,
     }
 }
 
-int stronglyConnectedCompunent(int v, vector<vector<int>> &edges)
+int stronglyConnectedComponent(int v, vector<vector<int>> &edges)
 {
     // Create Adjacency List
     unordered_map<int, list<int>> adj;
@@ -93,6 +93,7 @@ int stronglyConnectedCompunent(int v, vector<vector<int>> &edges)
 
 int main()
 {
+
     // Sample Input:1
     // 5
     // 6
@@ -111,6 +112,31 @@ int main()
     // 1 0
     // 2 3
     // 3 4
+
+    int V, E;
+
+    cout << "Enter number of vertices: ";
+    cin >> V;
+
+    cout << "Enter number of edges: ";
+    cin >> E;
+
+    vector<vector<int>> edges;
+
+    cout << "Enter edges (u v): " << endl;
+
+    for (int i = 0; i < E; i++)
+    {
+        int u, v;
+        cin >> u >> v;
+
+        edges.push_back({u, v});
+    }
+
+    int ans = stronglyConnectedComponent(V, edges);
+
+    cout << "Number of Strongly Connected Components: "
+         << ans << endl;
 
     return 0;
 }
