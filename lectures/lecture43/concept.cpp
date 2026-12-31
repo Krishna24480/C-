@@ -1,22 +1,35 @@
 #include<iostream>
 using namespace std;
 
-class Student {
+class Employee
+{
+private:
+    double salary;
 
-    private:
-        string name;
-        int age;
-        int height;
+public:
+    Employee() : salary(0) {}
 
-    public:
-    int getAge() {
-        return this->age;
+    void setSalary(double amount)
+    {
+        if (amount >= 0)
+        {
+            salary = amount;
+        }
+    }
+
+    double getSalary() 
+    {
+        return salary;
     }
 };
 
 int main() {
 
-    Student first;
+    Employee first;
+
+    first.setSalary(50000);
+
+    cout << "First Employee Salary is: " << first.getSalary() << endl;
 
     cout << "Sab sahi chalra hai" << endl;
 
